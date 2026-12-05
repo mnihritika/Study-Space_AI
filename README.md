@@ -1,4 +1,8 @@
-# Study-Space_AI
+# StudySpace AI
+
+🚀 **Live Demo:** [Open StudySpace AI](https://study-spaceai-gqgndlzqdttwwucqygxnj4.streamlit.app/)
+
+An AI-powered college study assistant built using Python, Streamlit, Gemini API, LangChain, and ChromaDB.
 # 📚 StudySpace AI – Personal AI Study Assistant
 
 StudySpace AI is an AI-powered study assistant designed to help students learn more effectively using Generative AI, Large Language Models and Retrieval-Augmented Generation (RAG).
