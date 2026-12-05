@@ -117,14 +117,14 @@ load_dotenv()
 
 api_key = os.getenv("GOOGLE_API_KEY")
 
-try:
-    if not api_key:
-        api_key = st.secrets.get("GOOGLE_API_KEY")
-except Exception:
-    pass
+if not api_key:
+    try:
+        api_key = st.secrets["GOOGLE_API_KEY"]
+    except Exception:
+        api_key = None
 
 if not api_key:
-    st.error("Google API key not found. Check your .env file.")
+    st.error("Google API key not found. Check your Streamlit Secrets.")
     st.stop()
 
 
